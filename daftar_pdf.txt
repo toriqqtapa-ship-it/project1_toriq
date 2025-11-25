@@ -1,0 +1,4 @@
+Company/Engineering/Archives/laporan_q1.pdf
+Company/Engineering/Documents/laporan_q1.pdf
+Company/HR/Archives/data_pegawai.pdf
+Company/HR/Documents/data_pegawai.pdf
